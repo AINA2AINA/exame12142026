@@ -17,12 +17,12 @@
 |---|---|
 | Étudiant 1 : RAZANAJATOVO Aina Miranto | |
 | Étudiant 1 : 4676 | |
-| Étudiant 1 : user Git | |
+| Étudiant 1 : AINA2AINA | |
 | Étudiant 2 : RAMANANTSOA Elinah Fitiavana | |
 | Étudiant 2 : 4737 | |
-| Étudiant 2 : user Git | |
+| Étudiant 2 : elihfitia-ops | |
 | SGBD choisi MySQL | |
-| Lien du dépôt Git | |
+| https://github.com/AINA2AINA/exame12142026 | |
 | 12/14/2026 | |
 
 ## Avancement global
@@ -45,9 +45,9 @@
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Dépôt Git créé et partagé avec l'enseignant | | À faire | |
-| [ ] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | | À faire | |
-| [ ] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | | À faire | |
+| [x] | Dépôt Git créé et partagé avec l'enseignant | Miranto | Fait | |
+| [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | Elinah | Fait | |
+| [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | Miranto | Fait | |
 | [ ] | Connexion à la base configurée et testée | | À faire | |
 | [ ] | Répartition des tâches entre les deux membres du binôme | | À faire | |
 | [ ] | Lecture complète du sujet et liste des questions au besoin | | À faire | |
