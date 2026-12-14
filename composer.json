@@ -1,0 +1,21 @@
+{
+    "name": "demo/flight-sqlite",
+    "authors": [
+        {
+            "name": "RAMANANTSOA Elinah Fitiavana",
+            "email": "ElihFitia@gmail.com"
+        },
+        {
+            "name": "RAZANAJATOVO Aina Miranto",
+            "email": "miranto.personal@gmail.com"
+        }
+    ],
+    "require": {
+        "flightphp/core": "^3.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    }
+}
