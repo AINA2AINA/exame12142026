@@ -32,8 +32,8 @@ CREATE TABLE trajet(
 
 CREATE TABLE tournee(
     id              INT PRIMARY KEY AUTO_INCREMENT,
-    debut           INT,
-    fin             INT,       
+    debut           DATE,
+    fin             DATE,       
     recette         VARCHAR(100);
     carburant       INT,
     moto            INT,  
