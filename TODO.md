@@ -72,11 +72,11 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
 | [x] | Script `insert_data.sql` créé | Elinah | Fait | |
-| [ ] | Au moins 4 motos et 4 livreurs | Elinah | En cours | |
-| [ ] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances | Elinah | En cours | |
-| [ ] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour | Miranto | En cours | |
-| [ ] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | Miranto | En cours | |
-| [ ] | Pannes insérées, dont une qui chevauche deux mois | Miranto | En cours | |
+| [x] | Au moins 4 motos et 4 livreurs | Elinah | Fait | |
+| [x] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances | Elinah | Fait | |
+| [x] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour | Miranto | Fait | |
+| [x] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | Miranto | Fait | |
+| [x] | Pannes insérées, dont une qui chevauche deux mois | Miranto | Fait | |
 
 ## 3. Saisie des tournées
 
