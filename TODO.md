@@ -15,12 +15,12 @@
 
 | Champ | Valeur |
 |---|---|
-| Étudiant 1 : RAZANAJATOVO Aina Miranto | |
-| Étudiant 1 : 4676 | |
-| Étudiant 1 : AINA2AINA | |
-| Étudiant 2 : RAMANANTSOA Elinah Fitiavana | |
-| Étudiant 2 : 4737 | |
-| Étudiant 2 : elihfitia-ops | |
+| Étudiant 1 : | RAZANAJATOVO Aina Miranto |
+| Étudiant 1 : | 4676 |
+| Étudiant 1 : | AINA2AINA |
+| Étudiant 2 : | RAMANANTSOA Elinah Fitiavana |
+| Étudiant 2 : | 4737 |
+| Étudiant 2 : | elihfitia-ops |
 | SGBD choisi | MySQL |
 | Lien du dépôt git | https://github.com/AINA2AINA/exame12142026 |
 | Date de dernière mise a jours | 12/14/2026 |
@@ -48,7 +48,7 @@
 | [x] | Dépôt Git créé et partagé avec l'enseignant | Miranto | Fait | |
 | [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | Elinah | Fait | |
 | [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | Miranto | Fait | |
-| [x] | Connexion à la base configurée et testée | Miranto Elinah | Fait | |
+| [ ] | Connexion à la base configurée et testée | Miranto | En cours | |
 | [x] | Répartition des tâches entre les deux membres du binôme | Miranto Elinah | Fait | |
 | [X] | Lecture complète du sujet et liste des questions au besoin | Miranto Elinah | Fait | |
 
