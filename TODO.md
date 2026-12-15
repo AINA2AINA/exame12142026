@@ -48,7 +48,7 @@
 | [x] | Dépôt Git créé et partagé avec l'enseignant | Miranto | Fait | |
 | [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | Elinah | Fait | |
 | [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | Miranto | Fait | |
-| [ ] | Connexion à la base configurée et testée | Miranto | En cours | |
+| [x] | Connexion à la base configurée et testée | Miranto | Fait | |
 | [x] | Répartition des tâches entre les deux membres du binôme | Miranto Elinah | Fait | |
 | [X] | Lecture complète du sujet et liste des questions au besoin | Miranto Elinah | Fait | |
 
